@@ -8,7 +8,8 @@ One self-contained web page that works on a phone first, since that's where most
 - A row of thin progress segments runs across the top, one a card. A fixed bar at the bottom holds Back and Next, and the last card says Start over.
 - Left and right arrow keys work too. Buttons are at least 44 pixels tall with a visible outline when focused.
 - Leave room for a phone's rounded corners and home bar, and use the visible screen height, not the full height, so browser bars don't cover the buttons.
-- Aim for no scrolling inside a card. If a card must scroll a little on a phone, show a small More button in the bottom bar. If it scrolls a lot, shorten it or split it.
+- Aim for no scrolling inside a card, on short phone screens as well as tall ones. Check at about 375 by 600 pixels too, which is a smaller phone with the browser's bars showing.
+- The buttons must never cover text. If a card is taller than the screen, start it at its title and show a small More button in the bottom bar until the end is reached. If it scrolls a lot, shorten it or split it.
 - Keep text at 14 pixels or larger on a phone. Nothing may run off the side.
 - Turn animation off for people who ask their device for reduced motion.
 - No tracking and no outside code. Web fonts are optional, with a system font as backup.
