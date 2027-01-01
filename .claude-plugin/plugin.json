@@ -1,0 +1,21 @@
+{
+  "name": "my-year-in-movies",
+  "displayName": "My Year in Movies",
+  "version": "1.0.0",
+  "description": "Turn a year of movies into a swipeable, shareable year in review, from Letterboxd, IMDb, ticket screenshots, a spreadsheet or memory.",
+  "author": {
+    "name": "jkirchhefer",
+    "url": "https://github.com/jkirchhefer"
+  },
+  "homepage": "https://github.com/jkirchhefer/my-year-in-movies",
+  "repository": "https://github.com/jkirchhefer/my-year-in-movies",
+  "license": "MIT",
+  "keywords": [
+    "movies",
+    "film",
+    "letterboxd",
+    "imdb",
+    "year-in-review",
+    "recap"
+  ]
+}
