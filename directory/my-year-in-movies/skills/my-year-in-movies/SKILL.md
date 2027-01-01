@@ -20,6 +20,7 @@ Any one of these is enough to start. Add the rest as it arrives, and never ask f
 - **Memory:** dates can be exact, just a month, or missing. Useful prompts are trips, holidays, bad weather weeks, who they watched with, and what they told friends to see.
 - **Apple Wallet or Google Wallet:** expired passes are the best cure for a gap. They survive old accounts and show format, seat and ticket count. A pass can show the booking before a change, so when it disagrees with the app or diary, trust the later one or ask.
 - **Theater history:** a screen recording of slowly scrolling through past tickets, screenshots, or order emails. Ask about other accounts, chains, and studio or ticketing apps, which are the usual reason trips are missing.
+- **Photos and keepsakes:** always ask, once, since people rarely think to offer them. Lobby selfies, dinner before the movie, ticket stubs, popcorn buckets, posters, the sofa, the pet that watched along. Ask early, and again when the first version is ready if none came. A year without photos still works.
 
 For a recording, pull out still pictures if the session can, and look at every one. If a title or date jumps between pictures, take them closer together. If that isn't possible, ask for screenshots. Skip upcoming showings, and note where the history starts, since many apps only show recent months.
 
@@ -54,6 +55,7 @@ Choose cards from `references/cards.md`.
 - Use 6 to 9 cards for a small year and 12 to 17 for most.
 - Look for the odd, specific finding ("every group trip was a film print") over the generic total. A title states the finding, not the topic.
 - Read their reviews. Short lines in their own words are what people enjoy most. Copy them exactly, with the film named. With no reviews, ask for a one-line verdict on three or four films.
+- Read every review, list title and list description before choosing cards, and look for a story the person was already telling: a running joke, a season they named, a grudge, a person they kept coming back to. It often beats any statistic.
 - Celebrate the year they had. Don't make fewer films sound like a failure.
 - Write the whole page in the person's language.
 

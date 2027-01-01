@@ -27,6 +27,8 @@ Prefer a card that draws the finding to one that lists it, and use a card only i
 
 ## More ideas
 
+- **Their own season:** a phase they named or a person they followed all year, as a dated timeline with their first and last words on it.
+- **The audience:** strangers, overheard lines and crowd reactions from their reviews, as speech bubbles.
 - **Movie type:** a playful label made from three or four real habits.
 - **Together:** whose picks won, and what everyone agreed on.
 - **Comfort films:** what they went back to, and when.

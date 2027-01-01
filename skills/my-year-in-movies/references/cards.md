@@ -43,6 +43,7 @@ Every type except cover and summary also takes `intro`, `facts` ([[big, label]])
 | frames | film prints as a strip of film | `rows` [[film, format]], `hot` [formats] |
 | cans | stacks of film cans, one per film | `columns` [{big, heading, count, text, win}] |
 | credits | every film as rolling end credits, lovely for a small year | from stats; or `rows` [title] |
+| timeline | dated stops down a line, such as one actor's films | `rows` [{when, title, quote}] |
 | text | title, intro, facts, quote | none |
 
 ## Ideas, strongest first
@@ -62,6 +63,8 @@ Prefer a card that draws the finding to one that lists it. Use a card only if th
 - **Taste:** genre, country, studio, era, most-watched director or actor. The export has none of these, so tag them yourself, count in code, and say on the card or in chat that the tags are yours.
 - **Against last year:** `last_year` in stats, cut off at the same date.
 - **Against everyone:** current moviegoing figures. Search for them and give the source.
+- **Their own season:** a phase they named or a person they followed all year, as a dated timeline with their first and last words on it.
+- **The audience:** strangers, overheard lines and crowd reactions from their reviews, as speech bubbles.
 - **Movie type:** a playful label made from three or four of their real habits.
 - **Together:** who watched with whom, whose picks won, what everyone agreed on (`groups.with`).
 - **Comfort films:** what they went back to, and when.

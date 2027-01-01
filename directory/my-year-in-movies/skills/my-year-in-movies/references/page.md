@@ -40,5 +40,6 @@ The last card is made to be screenshotted and sent to friends, often by people w
 
 - It looks like a ticket stub, with small notches down both sides.
 - It says whose year it is, shows two to four big numbers, and has two to five short lines with the most personal picks, then a one-line note with the dates covered.
+- Funny or personal titles such as "season of the year", "review of the year" and "lowest point" beat plain totals.
 - It fits one phone screen without scrolling, small phones included.
 - Tapping it hides the buttons and progress bar for a clean picture, and tapping again brings them back. Say so under the ticket.

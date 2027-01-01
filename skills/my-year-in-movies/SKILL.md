@@ -20,6 +20,7 @@ Any one of these is enough to start. Begin with what's there and add the rest as
 - **Memory:** type the list into a CSV with `title` and whatever else they know. Dates can be exact, a month (`2026-07`) or blank. Useful prompts: trips, holidays, bad weather weeks, who they watched with, what they told friends to see.
 - **Apple Wallet or Google Wallet:** expired passes are the best cure for a gap. They survive old accounts and show format, seat and ticket count. A pass can show the booking before a change, so when it disagrees with the app or diary, trust the later one or ask.
 - **Theater history:** a screen recording of slowly scrolling through past tickets works best, and screenshots or order emails work too. Ask whether they have more than one account or chain, and about studio or ticketing apps. These are the usual reason trips are missing.
+- **Photos and keepsakes:** always ask, once, since people rarely think to offer them. Lobby selfies, dinner before the movie, ticket stubs, popcorn buckets, posters, the sofa, the pet that watched along. Ask early, and again when the first version is ready if none came. A year without photos still works.
 
 Read recordings as images:
 
@@ -89,10 +90,11 @@ Then choose cards from `references/cards.md`. Read their reviews too: short line
 
 - Use as many cards as the year supports: 6 to 9 for a small year, 12 to 17 for most, more only if the person keeps asking.
 - Look for the odd, specific finding ("every group trip was a film print") over the generic total. A small number can be the best one.
+- Read every review, list title and list description before choosing cards, and look for a story the person was already telling: a running joke, a season they named, a grudge, a person they kept coming back to. It often beats any statistic.
 - Celebrate the year they had. Don't rank people by volume, and don't make fewer films sound like a failure.
 - Pick a palette and themes that fit their taste, not the default. Write the whole page in their language, with `lang` and `labels`.
 - Draw small tiles for favorite films from details they bring up. What a film means to them beats its plot, so ask what the joke or moment is.
-- **Always end on a share card** (`summary`), made to be screenshotted and sent to friends. It has to work for someone who sees nothing else: whose year it is, two to four numbers, and two to five lines with the most personal picks. It must fit one phone screen. Tapping it hides the buttons for a clean picture. `build.py` adds a plain one if you forget, but write your own. Strangers may see it, so ask before it names their regular theater, home town or anyone else.
+- **Always end on a share card** (`summary`), made to be screenshotted and sent to friends. It has to work for someone who sees nothing else: whose year it is, two to four numbers, and two to five lines with the most personal picks. Here, funny or personal titles such as "season of the year", "review of the year" and "lowest point" beat plain totals. It must fit one phone screen. Tapping it hides the buttons for a clean picture. `build.py` adds a plain one if you forget, but write your own. Strangers may see it, so ask before it names their regular theater, home town or anyone else.
 - Take every number from `stats.json` or compute it in code. Hedge where the data is partial: showtimes only cover trips with a time, and streaks only cover exact dates (`without_exact_day` counts the rest).
 
 Build a first version and let them react to it. Expect several rounds, because that's the fun part.
