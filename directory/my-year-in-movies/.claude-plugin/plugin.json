@@ -1,7 +1,7 @@
 {
   "name": "my-year-in-movies",
   "displayName": "My Year in Movies",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn a year of movies into a swipeable, shareable year in review, from Letterboxd, IMDb, ticket screenshots, a spreadsheet or memory.",
   "author": {
     "name": "jkirchhefer",

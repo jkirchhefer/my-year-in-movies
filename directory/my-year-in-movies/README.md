@@ -2,10 +2,6 @@
 
 Turn a year of movie-watching into a swipeable set of cards you can send to friends, ending on one made to be screenshotted.
 
-![Example cards for an invented person, Mia](assets/example.png)
-
-An example of the style, for an invented person. Claude designs each page fresh, so yours will look different.
-
 ## Use it
 
 Start a new chat and say something like:
