@@ -38,6 +38,8 @@ Ratings, reviews and exact dates are all optional. It works for one person, a co
 
 Exports and the data file can hold personal details, such as your email address, seats and dates. Keep them private. Only the finished page is meant for sharing.
 
+[Privacy policy](https://github.com/jkirchhefer/my-year-in-movies/blob/main/directory/my-year-in-movies/PRIVACY.md)
+
 ## Not affiliated
 
 This is an independent project. It is not connected to Letterboxd, IMDb, Trakt or any theater chain, and their names belong to their owners.
